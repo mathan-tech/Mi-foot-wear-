@@ -1,17 +1,9 @@
 MI FOOT WEAR — STATIC MULTI-PAGE WEBSITE
 
-Pages:
-- index.html  : Home
-- about.html  : About
-- shop.html   : Shop / categories
-- contact.html: Contact
+Pages: index.html (Home), about.html (About), shop.html (Shop), contact.html (Contact).
 
-How to use:
-1. Extract the ZIP file.
-2. Keep the assets folder beside the HTML files.
-3. Open index.html in a browser.
-4. Edit the placeholder shop address, phone number and email in contact.html.
-5. Replace sample product categories with your real products and prices in shop.html.
+How to use: Extract the ZIP, keep the assets folder beside the HTML files, and open index.html in a browser.
 
-This is a basic HTML/CSS/JavaScript website. It has no database or backend.
-The contact form is a front-end demo and does not send or store messages.
+Google Tag Manager container ID GTM-596W9GMP has been added to all four HTML pages using the code supplied.
+
+This is a basic HTML/CSS/JavaScript website with no database or backend. The contact form is a front-end demo and does not send or store messages. Replace the placeholder contact details and sample product categories before publishing.
